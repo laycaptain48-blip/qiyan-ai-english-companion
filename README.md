@@ -2,7 +2,21 @@
 
 面向中国 K12 的**多智能体英语口语陪练**原型 —— 中国国际大学生创新大赛参赛项目（高教主赛道·创意组）的核心闭环 Demo。
 
-在线 Demo：[https://qiyan-ai-english-companion.vercel.app](https://qiyan-ai-english-companion.vercel.app)
+**线上 Demo（公网可直接访问）**：[https://qiyan-ai-english-companion.vercel.app](https://qiyan-ai-english-companion.vercel.app)
+
+## 界面预览
+
+**渐撤式支架核心机制**：同一句口语输入在不同学习者阶段的支架强度向量与反馈策略差异（左：认知阶段，高支架；右：自动化阶段，支架渐撤）。
+
+![渐撤式支架对比](screenshots/02-fading-compare.jpg)
+
+**学生端口语陪练**：中央调度 S 向量、六智能体实时状态与本轮 CAF 诊断。
+
+![学生端核心引擎](screenshots/01-core-engine.jpg)
+
+**教师端看板**：「本次真实训练汇总」（真实数据）与「班级样例基线」（样例数据）分区呈现。
+
+![教师端看板](screenshots/03-teacher.jpg)
 
 ## 它解决什么 / 差异化内核
 
@@ -61,6 +75,10 @@ cp .env.example .env.local
 .
 ├── index.html
 ├── package.json
+├── screenshots/
+│   ├── 01-core-engine.jpg
+│   ├── 02-fading-compare.jpg
+│   └── 03-teacher.jpg
 ├── src/
 │   ├── App.jsx     # Demo 主组件（全部逻辑）
 │   └── main.jsx
