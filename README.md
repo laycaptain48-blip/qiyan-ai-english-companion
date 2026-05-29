@@ -2,6 +2,8 @@
 
 面向中国 K12 的**多智能体英语口语陪练**原型 —— 中国国际大学生创新大赛参赛项目（高教主赛道·创意组）的核心闭环 Demo。
 
+在线 Demo：[https://qiyan-ai-english-companion.vercel.app](https://qiyan-ai-english-companion.vercel.app)
+
 ## 它解决什么 / 差异化内核
 
 一节英语课内无法让每位学生开口、教师无法逐一诊断口语错误。本项目的差异化不在"又一个对话机器人"，而在**渐撤式支架（fading scaffolding）**：
